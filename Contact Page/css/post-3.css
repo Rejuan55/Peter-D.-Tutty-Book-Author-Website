@@ -1,0 +1,602 @@
+.elementor-kit-3 {
+
+
+    --e-global-color-primary: #063b41;
+
+
+
+    /*Green color theme changed to orange========================================*/
+    --e-global-color-secondary: #d1561d;
+
+
+    --e-global-color-text: #000000b0;
+    --e-global-color-accent: #cee3e7;
+    --e-global-color-df46f3a: #ffffff;
+
+
+    
+        /*all button color chnaged========================================*/
+    --e-global-color-6a8af25: #ff7636;
+
+
+
+    
+    --e-global-color-1299974: #faf1e2;
+    --e-global-color-5d223d9: #1f646d;
+    --e-global-typography-primary-font-family: "Questrial";
+    --e-global-typography-primary-font-weight: 600;
+    --e-global-typography-secondary-font-family: "Questrial";
+    --e-global-typography-secondary-font-weight: 400;
+    --e-global-typography-text-font-family: "Inter";
+    --e-global-typography-text-font-size: 16px;
+    --e-global-typography-text-font-weight: 400;
+    --e-global-typography-text-line-height: 1.8em;
+    --e-global-typography-accent-font-family: "Inter";
+    --e-global-typography-accent-font-size: 15px;
+    --e-global-typography-accent-font-weight: 400;
+    --e-global-typography-accent-text-transform: uppercase;
+    --e-global-typography-accent-line-height: 1em;
+    --e-global-typography-12d28b3-font-family: "Questrial";
+    --e-global-typography-12d28b3-font-size: 52px;
+    --e-global-typography-12d28b3-font-weight: 500;
+    --e-global-typography-12d28b3-line-height: 1.2em;
+    --e-global-typography-cf25776-font-family: "Questrial";
+    --e-global-typography-cf25776-font-size: 40px;
+    --e-global-typography-cf25776-font-weight: 400;
+    --e-global-typography-cf25776-line-height: 1.4em;
+    --e-global-typography-9cd366b-font-family: "Questrial";
+    --e-global-typography-9cd366b-font-size: 26px;
+    --e-global-typography-9cd366b-font-weight: 400;
+    --e-global-typography-9cd366b-line-height: 1.3em;
+    --e-global-typography-3a607be-font-family: "Questrial";
+    --e-global-typography-3a607be-font-size: 24px;
+    --e-global-typography-3a607be-font-weight: 500;
+    --e-global-typography-f33cd1a-font-family: "Questrial";
+    --e-global-typography-f33cd1a-font-size: 18px;
+    --e-global-typography-f33cd1a-font-weight: 400;
+    --e-global-typography-f33cd1a-line-height: 1.3em;
+    --e-global-typography-0912aa3-font-family: "Noto Serif";
+    --e-global-typography-0912aa3-font-size: 18px;
+    --e-global-typography-0912aa3-font-weight: 500;
+    --e-global-typography-0912aa3-font-style: italic;
+    --e-global-typography-6eb083b-font-family: "Noto Serif";
+    --e-global-typography-6eb083b-font-size: 15px;
+    --e-global-typography-6eb083b-font-weight: 400;
+    --e-global-typography-6eb083b-font-style: italic;
+    --e-global-typography-0fafbd6-font-family: "Noto Serif";
+    --e-global-typography-0fafbd6-font-size: 18px;
+    --e-global-typography-0fafbd6-font-weight: 400;
+    --e-global-typography-0fafbd6-font-style: italic;
+    --e-global-typography-0fafbd6-line-height: 1.8em;
+    --e-global-typography-6d1f4ff-font-family: "Questrial";
+    --e-global-typography-6d1f4ff-font-size: 56px;
+    --e-global-typography-6d1f4ff-font-weight: 600;
+    --e-global-typography-842fa44-font-family: "Questrial";
+    --e-global-typography-842fa44-font-size: 50px;
+    --e-global-typography-842fa44-font-weight: 600;
+    --e-global-typography-3b21f84-font-family: "Inter";
+    --e-global-typography-3b21f84-font-size: 18px;
+    --e-global-typography-3b21f84-font-weight: 400;
+    --e-global-typography-3b21f84-line-height: 1.8em;
+    --e-global-typography-a92de6b-font-family: "Noto Serif";
+    --e-global-typography-a92de6b-font-size: 14px;
+    --e-global-typography-a92de6b-font-weight: 500;
+    --e-global-typography-a92de6b-font-style: italic;
+    --e-global-typography-a92de6b-line-height: 1em;
+    --e-global-typography-202a1a5-font-family: "Questrial";
+    --e-global-typography-202a1a5-font-size: 59px;
+    --e-global-typography-202a1a5-font-weight: 500;
+    --e-global-typography-e1fcada-font-family: "Noto Serif";
+    --e-global-typography-e1fcada-font-size: 13px;
+    --e-global-typography-e1fcada-font-weight: 400;
+    --e-global-typography-e1fcada-text-transform: none;
+    --e-global-typography-e1fcada-font-style: italic;
+    --e-global-typography-45305bd-font-family: "Inter";
+    --e-global-typography-45305bd-font-size: 16px;
+    --e-global-typography-45305bd-font-weight: 400;
+    --e-global-typography-45305bd-text-transform: uppercase;
+    --e-global-typography-45305bd-line-height: 1em;
+    --e-global-typography-6db22bd-font-family: "Inter";
+    --e-global-typography-6db22bd-font-size: 15px;
+    --e-global-typography-6db22bd-font-weight: 400;
+    --e-global-typography-6db22bd-line-height: 1.2em;
+    --e-global-typography-51f1b3e-font-family: "Inter";
+    --e-global-typography-51f1b3e-font-size: 13px;
+    --e-global-typography-51f1b3e-font-weight: 400;
+    --e-global-typography-5d9870a-font-family: "Inter";
+    --e-global-typography-5d9870a-font-size: 14px;
+    --e-global-typography-5d9870a-font-weight: 400;
+    --e-global-typography-5d9870a-line-height: 1.8em;
+    --e-global-typography-d772d07-font-family: "Questrial";
+    --e-global-typography-d772d07-font-size: 16px;
+    --e-global-typography-d772d07-font-weight: 400;
+    --e-global-typography-d772d07-line-height: 1.3em;
+    --e-global-typography-b7ff206-font-family: "Questrial";
+    --e-global-typography-b7ff206-font-size: 100px;
+    --e-global-typography-b7ff206-font-weight: 500;
+    --e-global-typography-b7ff206-line-height: 1em;
+    color: var(--e-global-color-text);
+    font-family: var(--e-global-typography-text-font-family), Sans-serif;
+    font-size: var(--e-global-typography-text-font-size);
+    font-weight: var(--e-global-typography-text-font-weight);
+    line-height: var(--e-global-typography-text-line-height);
+  }
+  .elementor-kit-3 a {
+    color: var(--e-global-color-6a8af25);
+  }
+  .elementor-kit-3 h1 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-12d28b3-font-family), Sans-serif;
+    font-size: var(--e-global-typography-12d28b3-font-size);
+    font-weight: var(--e-global-typography-12d28b3-font-weight);
+    line-height: var(--e-global-typography-12d28b3-line-height);
+    letter-spacing: var(--e-global-typography-12d28b3-letter-spacing);
+    word-spacing: var(--e-global-typography-12d28b3-word-spacing);
+  }
+  .elementor-kit-3 h2 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-cf25776-font-family), Sans-serif;
+    font-size: var(--e-global-typography-cf25776-font-size);
+    font-weight: var(--e-global-typography-cf25776-font-weight);
+    line-height: var(--e-global-typography-cf25776-line-height);
+    letter-spacing: var(--e-global-typography-cf25776-letter-spacing);
+    word-spacing: var(--e-global-typography-cf25776-word-spacing);
+  }
+  .elementor-kit-3 h3 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-9cd366b-font-family), Sans-serif;
+    font-size: var(--e-global-typography-9cd366b-font-size);
+    font-weight: var(--e-global-typography-9cd366b-font-weight);
+    line-height: var(--e-global-typography-9cd366b-line-height);
+    letter-spacing: var(--e-global-typography-9cd366b-letter-spacing);
+    word-spacing: var(--e-global-typography-9cd366b-word-spacing);
+  }
+  .elementor-kit-3 h4 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-3a607be-font-family), Sans-serif;
+    font-size: var(--e-global-typography-3a607be-font-size);
+    font-weight: var(--e-global-typography-3a607be-font-weight);
+    line-height: var(--e-global-typography-3a607be-line-height);
+    letter-spacing: var(--e-global-typography-3a607be-letter-spacing);
+    word-spacing: var(--e-global-typography-3a607be-word-spacing);
+  }
+  .elementor-kit-3 h5 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-f33cd1a-font-family), Sans-serif;
+    font-size: var(--e-global-typography-f33cd1a-font-size);
+    font-weight: var(--e-global-typography-f33cd1a-font-weight);
+    line-height: var(--e-global-typography-f33cd1a-line-height);
+    letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+    word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+  }
+  .elementor-kit-3 h6 {
+    color: var(--e-global-color-primary);
+    font-family: var(--e-global-typography-d772d07-font-family), Sans-serif;
+    font-size: var(--e-global-typography-d772d07-font-size);
+    font-weight: var(--e-global-typography-d772d07-font-weight);
+    line-height: var(--e-global-typography-d772d07-line-height);
+    letter-spacing: var(--e-global-typography-d772d07-letter-spacing);
+    word-spacing: var(--e-global-typography-d772d07-word-spacing);
+  }
+  .elementor-kit-3 button,
+  .elementor-kit-3 input[type="button"],
+  .elementor-kit-3 input[type="submit"],
+  .elementor-kit-3 .elementor-button {
+    font-family: var(--e-global-typography-accent-font-family), Sans-serif;
+    font-size: var(--e-global-typography-accent-font-size);
+    font-weight: var(--e-global-typography-accent-font-weight);
+    text-transform: var(--e-global-typography-accent-text-transform);
+    line-height: var(--e-global-typography-accent-line-height);
+    color: var(--e-global-color-df46f3a);
+    background-color: var(--e-global-color-6a8af25);
+    padding: 16px 25px 16px 25px;
+  }
+  .elementor-kit-3 button:hover,
+  .elementor-kit-3 button:focus,
+  .elementor-kit-3 input[type="button"]:hover,
+  .elementor-kit-3 input[type="button"]:focus,
+  .elementor-kit-3 input[type="submit"]:hover,
+  .elementor-kit-3 input[type="submit"]:focus,
+  .elementor-kit-3 .elementor-button:hover,
+  .elementor-kit-3 .elementor-button:focus {
+    color: var(--e-global-color-df46f3a);
+    background-color: var(--e-global-color-5d223d9);
+    border-radius: 0px 0px 0px 0px;
+  }
+  .elementor-kit-3 label {
+    color: var(--e-global-color-6a8af25);
+    font-family: var(--e-global-typography-f33cd1a-font-family), Sans-serif;
+    font-size: var(--e-global-typography-f33cd1a-font-size);
+    font-weight: var(--e-global-typography-f33cd1a-font-weight);
+    line-height: var(--e-global-typography-f33cd1a-line-height);
+    letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+    word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+  }
+  .elementor-kit-3 input:not([type="button"]):not([type="submit"]),
+  .elementor-kit-3 textarea,
+  .elementor-kit-3 .elementor-field-textual {
+    font-family: var(--e-global-typography-text-font-family), Sans-serif;
+    font-size: var(--e-global-typography-text-font-size);
+    font-weight: var(--e-global-typography-text-font-weight);
+    line-height: var(--e-global-typography-text-line-height);
+    color: #0d1427;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #063b4145;
+  }
+  .elementor-kit-3 input:focus:not([type="button"]):not([type="submit"]),
+  .elementor-kit-3 textarea:focus,
+  .elementor-kit-3 .elementor-field-textual:focus {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: var(--e-global-color-secondary);
+  }
+  .elementor-section.elementor-section-boxed > .elementor-container {
+    max-width: 1140px;
+  }
+  .e-con {
+    --container-max-width: 1140px;
+  }
+  .elementor-widget:not(:last-child) {
+    margin-block-end: 20px;
+  }
+  .elementor-element {
+    --widgets-spacing: 20px 20px;
+  }
+   {
+  }
+  h1.entry-title {
+    display: var(--page-title-display);
+  }
+  .site-header {
+    padding-right: 0px;
+    padding-left: 0px;
+  }
+  @media (max-width: 1024px) {
+    .elementor-kit-3 {
+      --e-global-typography-text-font-size: 15px;
+      --e-global-typography-accent-font-size: 14px;
+      --e-global-typography-12d28b3-font-size: 48px;
+      --e-global-typography-cf25776-font-size: 35px;
+      --e-global-typography-9cd366b-font-size: 24px;
+      --e-global-typography-3a607be-font-size: 24px;
+      --e-global-typography-f33cd1a-font-size: 17px;
+      --e-global-typography-0912aa3-font-size: 17px;
+      --e-global-typography-0fafbd6-font-size: 17px;
+      --e-global-typography-6d1f4ff-font-size: 50px;
+      --e-global-typography-842fa44-font-size: 46px;
+      --e-global-typography-3b21f84-font-size: 17px;
+      --e-global-typography-202a1a5-font-size: 56px;
+      --e-global-typography-6db22bd-font-size: 15px;
+      --e-global-typography-5d9870a-font-size: 13px;
+      --e-global-typography-d772d07-font-size: 18px;
+      --e-global-typography-b7ff206-font-size: 100px;
+      font-size: var(--e-global-typography-text-font-size);
+      line-height: var(--e-global-typography-text-line-height);
+    }
+    .elementor-kit-3 h1 {
+      font-size: var(--e-global-typography-12d28b3-font-size);
+      line-height: var(--e-global-typography-12d28b3-line-height);
+      letter-spacing: var(--e-global-typography-12d28b3-letter-spacing);
+      word-spacing: var(--e-global-typography-12d28b3-word-spacing);
+    }
+    .elementor-kit-3 h2 {
+      font-size: var(--e-global-typography-cf25776-font-size);
+      line-height: var(--e-global-typography-cf25776-line-height);
+      letter-spacing: var(--e-global-typography-cf25776-letter-spacing);
+      word-spacing: var(--e-global-typography-cf25776-word-spacing);
+    }
+    .elementor-kit-3 h3 {
+      font-size: var(--e-global-typography-9cd366b-font-size);
+      line-height: var(--e-global-typography-9cd366b-line-height);
+      letter-spacing: var(--e-global-typography-9cd366b-letter-spacing);
+      word-spacing: var(--e-global-typography-9cd366b-word-spacing);
+    }
+    .elementor-kit-3 h4 {
+      font-size: var(--e-global-typography-3a607be-font-size);
+      line-height: var(--e-global-typography-3a607be-line-height);
+      letter-spacing: var(--e-global-typography-3a607be-letter-spacing);
+      word-spacing: var(--e-global-typography-3a607be-word-spacing);
+    }
+    .elementor-kit-3 h5 {
+      font-size: var(--e-global-typography-f33cd1a-font-size);
+      line-height: var(--e-global-typography-f33cd1a-line-height);
+      letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+      word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+    }
+    .elementor-kit-3 h6 {
+      font-size: var(--e-global-typography-d772d07-font-size);
+      line-height: var(--e-global-typography-d772d07-line-height);
+      letter-spacing: var(--e-global-typography-d772d07-letter-spacing);
+      word-spacing: var(--e-global-typography-d772d07-word-spacing);
+    }
+    .elementor-kit-3 button,
+    .elementor-kit-3 input[type="button"],
+    .elementor-kit-3 input[type="submit"],
+    .elementor-kit-3 .elementor-button {
+      font-size: var(--e-global-typography-accent-font-size);
+      line-height: var(--e-global-typography-accent-line-height);
+    }
+    .elementor-kit-3 label {
+      font-size: var(--e-global-typography-f33cd1a-font-size);
+      line-height: var(--e-global-typography-f33cd1a-line-height);
+      letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+      word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+    }
+    .elementor-kit-3 input:not([type="button"]):not([type="submit"]),
+    .elementor-kit-3 textarea,
+    .elementor-kit-3 .elementor-field-textual {
+      font-size: var(--e-global-typography-text-font-size);
+      line-height: var(--e-global-typography-text-line-height);
+    }
+    .elementor-section.elementor-section-boxed > .elementor-container {
+      max-width: 1024px;
+    }
+    .e-con {
+      --container-max-width: 1024px;
+    }
+  }
+  @media (max-width: 767px) {
+    .elementor-kit-3 {
+      --e-global-typography-12d28b3-font-size: 42px;
+      --e-global-typography-cf25776-font-size: 32px;
+      --e-global-typography-3a607be-font-size: 22px;
+      --e-global-typography-6d1f4ff-font-size: 46px;
+      --e-global-typography-842fa44-font-size: 43px;
+      --e-global-typography-45305bd-font-size: 15px;
+      --e-global-typography-d772d07-font-size: 16px;
+      --e-global-typography-b7ff206-font-size: 80px;
+      font-size: var(--e-global-typography-text-font-size);
+      line-height: var(--e-global-typography-text-line-height);
+    }
+    .elementor-kit-3 h1 {
+      font-size: var(--e-global-typography-12d28b3-font-size);
+      line-height: var(--e-global-typography-12d28b3-line-height);
+      letter-spacing: var(--e-global-typography-12d28b3-letter-spacing);
+      word-spacing: var(--e-global-typography-12d28b3-word-spacing);
+    }
+    .elementor-kit-3 h2 {
+      font-size: var(--e-global-typography-cf25776-font-size);
+      line-height: var(--e-global-typography-cf25776-line-height);
+      letter-spacing: var(--e-global-typography-cf25776-letter-spacing);
+      word-spacing: var(--e-global-typography-cf25776-word-spacing);
+    }
+    .elementor-kit-3 h3 {
+      font-size: var(--e-global-typography-9cd366b-font-size);
+      line-height: var(--e-global-typography-9cd366b-line-height);
+      letter-spacing: var(--e-global-typography-9cd366b-letter-spacing);
+      word-spacing: var(--e-global-typography-9cd366b-word-spacing);
+    }
+    .elementor-kit-3 h4 {
+      font-size: var(--e-global-typography-3a607be-font-size);
+      line-height: var(--e-global-typography-3a607be-line-height);
+      letter-spacing: var(--e-global-typography-3a607be-letter-spacing);
+      word-spacing: var(--e-global-typography-3a607be-word-spacing);
+    }
+    .elementor-kit-3 h5 {
+      font-size: var(--e-global-typography-f33cd1a-font-size);
+      line-height: var(--e-global-typography-f33cd1a-line-height);
+      letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+      word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+    }
+    .elementor-kit-3 h6 {
+      font-size: var(--e-global-typography-d772d07-font-size);
+      line-height: var(--e-global-typography-d772d07-line-height);
+      letter-spacing: var(--e-global-typography-d772d07-letter-spacing);
+      word-spacing: var(--e-global-typography-d772d07-word-spacing);
+    }
+    .elementor-kit-3 button,
+    .elementor-kit-3 input[type="button"],
+    .elementor-kit-3 input[type="submit"],
+    .elementor-kit-3 .elementor-button {
+      font-size: var(--e-global-typography-accent-font-size);
+      line-height: var(--e-global-typography-accent-line-height);
+    }
+    .elementor-kit-3 label {
+      font-size: var(--e-global-typography-f33cd1a-font-size);
+      line-height: var(--e-global-typography-f33cd1a-line-height);
+      letter-spacing: var(--e-global-typography-f33cd1a-letter-spacing);
+      word-spacing: var(--e-global-typography-f33cd1a-word-spacing);
+    }
+    .elementor-kit-3 input:not([type="button"]):not([type="submit"]),
+    .elementor-kit-3 textarea,
+    .elementor-kit-3 .elementor-field-textual {
+      font-size: var(--e-global-typography-text-font-size);
+      line-height: var(--e-global-typography-text-line-height);
+    }
+    .elementor-section.elementor-section-boxed > .elementor-container {
+      max-width: 767px;
+    }
+    .e-con {
+      --container-max-width: 767px;
+    }
+  }
+  
+
+
+
+  .book-preview-inner {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 30px 0;
+  }
+  
+  .book-cover img {
+    max-width: 320px;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .book-content {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .book-genre {
+    font-style: italic;
+    color: #607d3b;
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+  
+  .book-title {
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 0 0 10px;
+    color: #092532;
+  }
+  
+  .book-rating {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 20px;
+  }
+  
+  .book-rating span:first-child {
+    color: #009688;
+    margin-right: 8px;
+  }
+  
+  .book-tabs {
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+  }
+  
+  .book-tabs span {
+    cursor: pointer;
+    padding-bottom: 6px;
+    font-weight: 500;
+    color: #2c3e50;
+    border-bottom: 2px solid transparent;
+  }
+  
+  .book-tabs .active-tab {
+    border-color: #607d3b;
+    color: #607d3b;
+  }
+  
+  .book-description {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+  
+  .book-buttons a {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-right: 15px;
+    background: #ff7636;;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.2);
+  }
+  
+  .book-buttons a:hover {
+    background: #00695c;
+    color: white;
+  }
+  
+  .book-buttons strong {
+    font-weight: 600;
+  }
+
+
+  .book-preview-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .book-cover {
+    flex: 0 0 45%;
+    max-width: 45%;
+  }
+  
+  .book-cover img {
+    width: 100%;
+    height: auto;
+    max-width: 500px; /* You can adjust this to 600px, 700px, etc. */
+  }
+  
+  .book-content {
+    flex: 1;
+    max-width: 550px;
+  }
+
+
+
+
+/* overflow fixing=============================================== */
+  body, html {
+    overflow-x: hidden;
+  }
+
+
+
+
+/* book review star color at the top=============================================== */
+.jki-star-solid{
+  color: #ff7636;
+}
+
+
+.h2-title-orngcolor{
+  color: #ff7636;
+}
+
+.a-class-hover:hover{
+  color: white;
+  
+}
+
+
+
+
+
+
+/* ================makking nav bar fixed position=============================================== */
+
+.sticky-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
